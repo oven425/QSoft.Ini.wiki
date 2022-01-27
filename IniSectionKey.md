@@ -7,4 +7,10 @@ public class Setting
         [IniSectionKey(Key ="DefaultPort")]
         public int Port { set; get; }
 }
+string ini_str = IniConvert.SerializeObject(setting);
+/*
+[Setting]
+IP=127.0.0.1
+DefaultPort=88
+*/
 ```
