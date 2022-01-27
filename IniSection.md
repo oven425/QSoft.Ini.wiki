@@ -24,6 +24,14 @@ Port=88
 if property is object which like class, default transform xml
 ```c#
 [IniSection(Name = "Address")]
+public class RemoteSetting
+{
+    public string IP { set; get; }
+    public int Port { set; get; }
+    public string Account { set; get; }
+    public string Password { set; get; }
+}
+
 public class Setting
 {
     public string IP { set; get; }
