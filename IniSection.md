@@ -36,7 +36,9 @@ Setting setting = new Setting()
     IP = "127.0.0.1",
     Port = 88,
     Ftp_Log = new RemoteSetting() { IP = "127.0.0.100", Port = 50, Account = "Allen", Password = "123" }
-};
+};  
+
+string ini_str = IniConvert.SerializeObject(setting);
 /*
 [Address]
 IP=127.0.0.1
@@ -47,6 +49,17 @@ Ftp_Log=<?xml version="1.0" encoding="utf-8"?><RemoteSetting xmlns:xsd="http://w
 but add IniSection attribute to the property
 
 ```c#
+[IniSection(Name = "Address")]
+public class Setting
+{
+    public string IP { set; get; }
+    public int Port { set; get; }
+    [IniSection(Name = "Ftp1")]
+    public RemoteSetting Ftp_Log { set; get; }
+}
+
+string ini_str = IniConvert.SerializeObject(setting);
+
 /*
 [Address]
 IP=127.0.0.1
