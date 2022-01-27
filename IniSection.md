@@ -58,6 +58,13 @@ public class Setting
     public RemoteSetting Ftp_Log { set; get; }
 }
 
+Setting setting = new Setting()
+{
+    IP = "127.0.0.1",
+    Port = 88,
+    Ftp_Log = new RemoteSetting() { IP = "127.0.0.100", Port = 50, Account = "Allen", Password = "123" }
+}; 
+
 string ini_str = IniConvert.SerializeObject(setting);
 
 /*
