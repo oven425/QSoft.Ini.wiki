@@ -2,11 +2,8 @@ Welcome to the QSoft.Ini wiki!
 
 hope this document can help your work.
 
-# A
-## aa
-### bb
 
-## Simple example
+# Simple example
 
 ```c#
 Setting setting = new Setting()
@@ -22,6 +19,7 @@ Port=88
 */
 var deserialize = IniConvert.DeserializeObject<Setting>(ini_str);
 ```
+# Attribute
 ## IniIgnore
 Use attribute ignore exist property
 
