@@ -18,7 +18,8 @@ Port=88
 */
 var deserialize = IniConvert.DeserializeObject<Setting>(ini_str);
 ```
-## Use attribute ignore exist property
+## IniIgnore
+Use attribute ignore exist property
 
 ```c#
 public class Setting
